@@ -131,7 +131,7 @@
 | Ringkasan, Ujian, Bank Soal &amp; Kelas | Monitoring, Hasil, Siswa &amp; Guru |
 | :---: | :---: |
 | <img src="docs/demo-dashboard-ujian.gif" alt="Preview Ringkasan, Ujian, Bank Soal, dan Kelas EduQuas" /> | <img src="docs/demo-proctoring-monitoring.gif" alt="Preview Monitoring, Hasil, Siswa, dan Guru EduQuas" /> |
-| Proctoring Guru: Riwayat Pelanggaran, Peringatan &amp; Buka Kunci | Pengerjaan Ujian Peserta &amp; Pengumpulan |
+| Proctoring Guru: Riwayat Pelanggaran, Peringatan &amp; Buka Kunci | Alur Peserta: Masuk Kode Ujian, Pengerjaan &amp; Pengumpulan |
 | <img src="docs/demo-guru-proctoring.gif" alt="Preview Proctoring Guru EduQuas" /> | <img src="docs/demo-siswa-ujian.gif" alt="Preview Pengerjaan Ujian Peserta EduQuas" /> |
 
 <div align="center">
