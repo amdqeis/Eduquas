@@ -1,6 +1,0 @@
-# Replace the domain with the production hostname. Caddy must join caddy_net.
-eduquas.example.com {
-    @backend path /api/* /socket.io /socket.io/*
-    reverse_proxy @backend eduquas_backend:3000
-    reverse_proxy eduquas_frontend:3000
-}

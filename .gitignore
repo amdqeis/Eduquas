@@ -82,7 +82,11 @@ docker-data/
 *.db-journal
 
 # ─── AI ASSISTANT & TOOLING ─────────────────────────────────
+.agent/
 .agents/
+AGENTS.md
+CLAUDE.md
+memori.md
 .engram/
 .gemini/
 .cursor/
