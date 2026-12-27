@@ -1,21 +1,16 @@
-"use client";
+import type { Metadata } from "next";
+import { DashboardShell } from "./DashboardShell";
 
-import { usePathname } from "next/navigation";
-import { Dashboard } from "@/components/dashboard/Dashboard";
-import "./dashboard.css";
+export const metadata: Metadata = {
+  title: "Dashboard",
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
-export default function DashboardLayout({ children }: { children: React.ReactNode }) {
-  const pathname = usePathname();
-  const isPreview = pathname.startsWith("/dashboard/preview");
-
-  if (isPreview) {
-    return <>{children}</>;
-  }
-
-  return (
-    <>
-      {children}
-      <Dashboard />
-    </>
-  );
+export default function DashboardLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return <DashboardShell>{children}</DashboardShell>;
 }
